@@ -151,16 +151,16 @@ $violin->validate([
 You can add (or overwrite) rule messages for total flexibility, using the `addRuleMessage`.
 
 ```php
-    $violin->addRuleMessage('required', 'You better fill in the {field} field, or else.');
+$violin->addRuleMessage('required', 'You better fill in the {field} field, or else.');
 ```
 
 ### Adding Custom Error Messages in bulk
 
 ```php
-    $violin->addRuleMessages([
-        'required' => 'You better fill in the {field} field, or else.',
-        'int'      => 'The {field} needs to be an integer, but I found {value}.'
-    ]);
+$violin->addRuleMessages([
+   'required' => 'You better fill in the {field} field, or else.',
+   'int'      => 'The {field} needs to be an integer, but I found {value}.'
+]);
 ```
 
 If you are looking how to handle error messages, you can find it [here](errors).

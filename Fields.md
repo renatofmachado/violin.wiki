@@ -1,5 +1,3 @@
-# Violin > Fields
-
 # Field Messages
 
 Any field messages you add are used before any default or custom rule messages.

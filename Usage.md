@@ -1,5 +1,3 @@
-# Violin > Usage
-
 # Basic Usage
 
 Violin is extremely easy to use. In order to perform a validation, you have to define the input and the rules.

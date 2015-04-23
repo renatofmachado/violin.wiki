@@ -1,5 +1,3 @@
-# Violin > Handling Errors
-
 When a validation fails, errors are stored within Violin.
 To access them you have to call the `errors()` which returns an instance of `MessageBag` which has a variety of methods that allow you to work with error messages.
 

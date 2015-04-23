@@ -1,5 +1,3 @@
-# Violin > Setup
-
 # Installation
 
 You can manually install Violin by downloading the most recent release and require its files in your project.

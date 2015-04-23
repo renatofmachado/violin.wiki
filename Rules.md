@@ -161,4 +161,4 @@ $violin->addRuleMessages([
 ]);
 ```
 
-If you are looking how to handle error messages, you can find it [here](errors).
+If you are looking how to handle error messages, you can find it [here](handling-errors).

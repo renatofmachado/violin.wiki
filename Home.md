@@ -1,38 +1,12 @@
-# violin
+# Violin > Home
 
-[![Build Status](https://travis-ci.org/alexgarrett/violin.svg?branch=master)](https://travis-ci.org/alexgarrett/violin)
+# Introduction
 
 Violin is an easy to use, highly customisable PHP validator.
+This wiki will serve as the main source of documentation for developers working or contributing to Violin.
 
-**Note: This package is under heavy development and is not recommended for production.**
+> Note: This package is under heavy development and is not recommended for production.
 
-## Installing
+## Contribution Guidelines
 
-Install using Composer.
-
-```json
-{
-    "require": {
-        "alexgarrett/violin": "2.*"
-    }
-}
-```
-
-## Basic usage
-
-```php
-use Violin\Violin;
-
-$v = new Violin;
-
-$v->validate([
-    'name'  => ['billy', 'required'],
-    'age'   => [20, 'required|int']
-]);
-
-if($v->passes()) {
-    echo 'Validation passed, woo!';
-} else {
-    echo '<pre>', var_dump($v->errors()->all()), '</pre>';
-}
-```
+You can check Violin's contribution guidelines [here](https://github.com/alexgarrett/violin/blob/master/CONTRIBUTING.md).

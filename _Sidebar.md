@@ -3,7 +3,7 @@
  - [[Home|Home]]
  - [[Setup|Setup]]
  - [[Using Violin|Usage]]
- - [[Rules|Rules]
+ - [[Rules|Rules]]
  - [[Fields|Fields]]
  - [[Handling Errors|errors]]
  - [[Extending Violin|Extending]]

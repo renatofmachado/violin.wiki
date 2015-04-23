@@ -1,5 +1,3 @@
-# Violin > Rules
-
 You can use Violin's default rules, or create your own custom rules.
 Every rule provides a error message (in case if the validation fails) and if the rule is skippable.
 

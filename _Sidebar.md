@@ -5,5 +5,5 @@
  - [[Using Violin|Usage]]
  - [[Rules|Rules]]
  - [[Fields|Fields]]
- - [[Handling Errors|errors]]
+ - [[Handling Errors|handling-errors]]
  - [[Extending Violin|Extending]]

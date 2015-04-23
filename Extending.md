@@ -1,5 +1,3 @@
-# Violin > Extending Violin
-
 Violin can be extended to allow a class to handle custom validation that may require dependencies.
 
 > **Note**: Your custom rules validation methods should start with `validate_` followed by your custom rule name.
